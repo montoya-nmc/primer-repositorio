@@ -1,0 +1,28 @@
+{
+  "contrasena": "12345",
+  "nombre": "larry hola",
+  "larry": {
+    "contrasena": "123",
+    "nombre": "larry",
+    "correo": "niko",
+    "registro": "2025-08-07"
+  },
+  "samuel": {
+    "contrasena": "180",
+    "nombre": "samuel",
+    "correo": "",
+    "registro": "2025-08-07"
+  },
+  "miguel": {
+    "contrasena": "1234",
+    "nombre": "miguel",
+    "correo": "",
+    "registro": "2025-08-08"
+  },
+  "migue": {
+    "contrasena": "1021",
+    "nombre": "migue",
+    "correo": "",
+    "registro": "2025-08-30"
+  }
+}
